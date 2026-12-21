@@ -1,0 +1,14 @@
+# Existing Python cache
+__pycache__/
+*.pyc
+
+# Existing experiment output
+lcnn/exp_result/
+events.out.tfevents.*
+
+# Existing model weights
+*.pt
+*.pth
+
+# Existing nested Fairseq repository
+lcnn/fairseq/
